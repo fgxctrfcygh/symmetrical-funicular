@@ -1,0 +1,26 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+         let yosh = prompt("Yoshingizni kiriting:");
+        let vaqt = prompt("Qanday vaqtda kino chiqmoqchisiz? (18:00 dan keyin yoki 18:00 dan avval)");
+        let narx = 0;
+        if (yosh <= 10) {
+            narx = 5000;
+        } else if (yosh <= 18) {
+            narx = 8000;
+        } else {
+            narx = 12000;
+        }
+        if (vaqt >= "18:00") {
+            narx += 2000;
+        }
+        alert("Sizning chipta narxınız: " + narx + " so'm");
+
+    </script>
+
+</body>
+</html>
